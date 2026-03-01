@@ -1,0 +1,123 @@
+/* Configurações Gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    line-height: 1.6;
+    color: #333;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+h2 {
+    margin-bottom: 30px;
+    font-size: 2rem;
+}
+
+/* Flexbox Reutilizável */
+.flex-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+/* Botões */
+.btn-primary {
+    background-color: #d35400;
+    color: white;
+    padding: 12px 30px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #e67e22;
+}
+
+/* Faixa 1: Hero */
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1581428982868-e410dd047a90?auto=format&fit=crop&w=1350&q=80');
+    background-size: cover;
+    background-position: center;
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+}
+
+.hero-content h1 {
+    font-size: 3rem;
+    margin-bottom: 15px;
+}
+
+/* Faixa 3: Cards de Serviço */
+.card {
+    background: #f4f4f4;
+    padding: 20px;
+    flex: 1 1 300px; /* Base de 300px, cresce e encolhe */
+    border-radius: 8px;
+    border-bottom: 4px solid #d35400;
+}
+
+/* Faixa 4: Benefícios */
+.beneficios {
+    background-color: #2c3e50;
+    color: white;
+}
+
+.beneficio-item {
+    flex: 1 1 200px;
+    padding: 20px;
+}
+
+/* Faixa 5: Formulário */
+.form-contato {
+    display: flex;
+    flex-direction: column;
+    max-width: 500px;
+    margin: auto;
+    gap: 15px;
+}
+
+.form-contato input, .form-contato textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* RESPONSIVIDADE (Mobile First / Adjustments) */
+@media (max-width: 768px) {
+    .hero-content h1 {
+        font-size: 2rem;
+    }
+    
+    .flex-container {
+        flex-direction: column;
+    }
+
+    .hero {
+        height: 60vh;
+    }
+}
